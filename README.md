@@ -26,7 +26,6 @@ You only do this once. When there is a new version, the game tells you when you 
 | Cast your spell | Right click. For stronger spells hold it, and let go when the bar is full |
 | Kick | Right click with no runes |
 | Dodge roll | Space |
-| Take back the last rune | Z |
 | Drop all runes | Q |
 | Zoom | Mouse wheel |
 | Scoreboard | Hold Tab |
@@ -34,6 +33,7 @@ You only do this once. When there is a new version, the game tells you when you 
 | Ping a place | Alt + click. Hold Alt and drag for more kinds |
 | Sound on or off | M |
 | Full screen | F11 |
+| Report a bug or an idea | F1 |
 | Menu | Esc |
 
 A spell is one, two or three runes. The **Spellbook** in the menu shows every rune and every spell.

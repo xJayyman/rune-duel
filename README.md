@@ -24,7 +24,7 @@ You only do this once. When there is a new version, the game tells you when you 
 | Walk | W A S D |
 | Draw a rune | Hold the left mouse button and draw, anywhere |
 | Cast your spell | Right click. For stronger spells hold it, and let go when the bar is full |
-| Kick | Right click with no runes |
+| Kick | Mouse 4 (the back button), or right click with no runes |
 | Dodge roll | Space |
 | Drop all runes | Q |
 | Zoom | Mouse wheel |
@@ -35,6 +35,8 @@ You only do this once. When there is a new version, the game tells you when you 
 | Full screen | F11 |
 | Report a bug or an idea | F1 |
 | Menu | Esc |
+
+You can change most keys: Settings, then Keys.
 
 A spell is one, two or three runes. The **Spellbook** in the menu shows every rune and every spell.
 

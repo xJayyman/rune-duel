@@ -24,9 +24,10 @@ You only do this once. When there is a new version, the game tells you when you 
 | Walk | W A S D |
 | Draw a rune | Hold the left mouse button and draw, anywhere |
 | Cast your spell | Right click. For stronger spells hold it, and let go when the bar is full |
-| Kick | Mouse 4 (the back button), or right click with no runes |
+| Kick | Mouse 4 (the back button) |
 | Dodge roll | Space |
-| Drop all runes | Q |
+| Take back the last rune | Q |
+| Spellbook | P |
 | Zoom | Mouse wheel |
 | Scoreboard | Hold Tab |
 | Chat | Enter for your team, Shift + Enter for all |
@@ -38,7 +39,7 @@ You only do this once. When there is a new version, the game tells you when you 
 
 You can change most keys: Settings, then Keys.
 
-A spell is one, two or three runes. The **Spellbook** in the menu shows every rune and every spell.
+A spell is one, two or three runes. The **Spellbook** in the menu, or on P, shows every rune and every spell.
 
 ## Playing with friends
 

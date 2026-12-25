@@ -1,6 +1,6 @@
 # Rune Duel
 
-Wizard duels for up to four players. You draw runes with your mouse, and the runes become spells.
+Wizard duels for up to eight players. You draw runes with your mouse, and the runes become spells.
 
 It is free, it is still being made, and it changes a lot. Only the finished game is here, not the code.
 
@@ -30,6 +30,8 @@ You only do this once. When there is a new version, the game tells you when you 
 | Drop all runes | Q |
 | Zoom | Mouse wheel |
 | Scoreboard | Hold Tab |
+| Chat | Enter for your team, Shift + Enter for all |
+| Ping a place | Alt + click. Hold Alt and drag for more kinds |
 | Sound on or off | M |
 | Full screen | F11 |
 | Menu | Esc |
@@ -40,7 +42,8 @@ A spell is one, two or three runes. The **Spellbook** in the menu shows every ru
 
 One of you hosts, the others join with the host's address.
 
-- **Host:** Play, Host a game. Your router has to let **UDP port 25565** through to your computer. Give your friends your public address.
-- **Join:** Play, Join a game, type the address.
+- **Host:** Play, Multiplayer, Host a game. Your router has to let **UDP port 25565** through to your computer. Give your friends your public address.
+- **Join:** Play, Multiplayer, type the address. Games in the same house are listed by themselves.
+- **In the lobby** everybody picks a side, a colour and a wizard, and says ready. The host picks the map and the mode, and can add AI wizards.
 
 Everybody needs the same version. If the game says yours is older, close it and open it again.

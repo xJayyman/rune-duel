@@ -45,7 +45,7 @@ A spell is one, two or three runes. The **Spellbook** in the menu, or on P, show
 
 One of you hosts, the others join with the host's address.
 
-- **Host:** Play, Multiplayer, Host a game. Your router has to let **UDP port 25565** through to your computer. Give your friends your public address.
+- **Host:** Play, Multiplayer, Host a game. The game asks your router to open the port by itself, and the lobby tells you if that worked. If not, forward **UDP port 25565** to your computer in the router's settings. Give your friends the address the lobby shows.
 - **Join:** Play, Multiplayer, type the address. Games in the same house are listed by themselves.
 - **In the lobby** everybody picks a side, a colour and a wizard, and says ready. The host picks the map and the mode, and can add AI wizards.
 

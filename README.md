@@ -43,10 +43,12 @@ A spell is one, two or three runes. The **Spellbook** in the menu, or on P, show
 
 ## Playing with friends
 
-One of you hosts, the others join with the host's address.
+One of you hosts, the others join with a friend code or the host's address.
 
-- **Host:** Play, Multiplayer, Host a game. The game asks your router to open the port by itself, and the lobby tells you if that worked. If not, forward **UDP port 25565** to your computer in the router's settings. Give your friends the address the lobby shows.
-- **Join:** Play, Multiplayer, type the address. Games in the same house are listed by themselves.
+- **Host:** Play, Multiplayer, Host a game. The lobby shows a friend code: copy it and send it to your friends. Nothing to set up in your router.
+- **Join:** Play, Multiplayer, type the code. Games in the same house are listed by themselves.
+- **Friend codes** run through a relay of Cloudflare, so players who use the code never see anybody's address, and nobody sees theirs. Cloudflare does.
+- **By address** works too, also in the same match, but then you and the host's computer see each other's address. The game asks the host's router to open the port by itself, and the lobby tells you if that worked. If not, forward **UDP port 25565** to the host's computer in the router's settings.
 - **In the lobby** everybody picks a side, a colour and a wizard, and says ready. The host picks the map and the mode, and can add AI wizards.
 
 Everybody needs the same version. If the game says yours is older, close it and open it again.
